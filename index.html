@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>やることノート</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="notebook">
+    <header class="notebook__header">
+      <p class="notebook__eyebrow">MY DAILY LOG</p>
+      <h1 class="notebook__title">やることノート</h1>
+      <p class="notebook__count" id="count">きょうの タスクは 0 個</p>
+    </header>
+
+    <form class="add-form" id="add-form">
+      <input
+        type="text"
+        id="task-input"
+        class="add-form__input"
+        placeholder="なにを する?"
+        autocomplete="off"
+      >
+      <button type="submit" class="add-form__button">くわえる</button>
+    </form>
+
+    <ul class="task-list" id="task-list">
+      <!-- タスクはJavaScriptで追加されます -->
+    </ul>
+
+    <p class="empty-state" id="empty-state">まだ タスクが ないよ。うえから ついかしてね。</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
